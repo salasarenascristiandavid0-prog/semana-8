@@ -1,0 +1,2 @@
+- El comando 'uname -a' muestra información detallada del sistema operativo, el kernel y la arquitectura del hardware. El comando 'whoami' muestra el nombre del usuario actual en la sesión.
+- Conocer la información del sistema es fundamental para administrar un servidor porque permite verificar la compatibilidad del software, detectar vulnerabilidades y auditar los privilegios del usuario ejecutor.

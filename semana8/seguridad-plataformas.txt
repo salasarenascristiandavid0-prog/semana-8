@@ -1,0 +1,5 @@
+1. No exponer datos personales de los miembros.
+2. Proteger credenciales con políticas de contraseñas fuertes.
+3. Usar conexiones seguras y cifradas (HTTPS/SSL).
+4. Registrar y auditar los accesos al sistema.
+5. Limitar el acceso a información sensible según roles.
